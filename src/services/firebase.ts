@@ -2,13 +2,15 @@ import { initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  apiKey: "AIzaSyB2mFReLkrey7iT5GZ9a2uyr_3z9_dVYZE",
+  authDomain: "csp1-6a50f.firebaseapp.com",
+  projectId: "csp1-6a50f",
+  storageBucket: "csp1-6a50f.firebasestorage.app",
+  messagingSenderId: "16441139102",
+  appId: "1:16441139102:web:60ceeb9a89148706f0008f",
+  measurementId: "G-0SE2Y9BG4Q"
 };
 
 const app = initializeApp(firebaseConfig);
@@ -16,3 +18,4 @@ const auth = getAuth(app);
 const db = getFirestore(app);
 
 export { auth, db };
+
